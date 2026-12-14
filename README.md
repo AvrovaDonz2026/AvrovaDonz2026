@@ -8,6 +8,7 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-AvrovaDonz2026-181717?style=flat-square&logo=github)](https://github.com/AvrovaDonz2026)
 [![X](https://img.shields.io/badge/X-@felificial-000000?style=flat-square&logo=x)](https://x.com/felificial)
+[![Tokens Stats](https://tokens.ci/api/embed/AvrovaDonz2026/svg?graph=1&today=1&rank=total&tokens=compact&cost=compact)](https://tokens.ci/u/AvrovaDonz2026)
 
 </div>
 
